@@ -1,0 +1,20 @@
+plandalf_host:
+  default: admin.plandalf.dev
+  max: 253
+default_mode:
+  type: enum
+  default: live
+  choices:
+    - live
+    - test
+publishers:
+  type: enum
+  default: staff
+  choices:
+    - staff
+    - admins
+show_in_edited_posts:
+  default: true
+banner_timer:
+  default: ""
+  max: 128

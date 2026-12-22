@@ -1,0 +1,10 @@
+{
+  "name": "Plandalf",
+  "component": true,
+  "authors": "Mitchell Flindell",
+  "about_url": "https://github.com/plandalf/discourse-plandalf",
+  "license_url": "https://github.com/plandalf/discourse-plandalf/blob/main/LICENSE",
+  "theme_version": "1.0.0",
+  "minimum_discourse_version": "2026.11.0",
+  "modifiers": {"svg_icons": ["cart-shopping"]}
+}

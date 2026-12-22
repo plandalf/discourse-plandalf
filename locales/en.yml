@@ -1,0 +1,10 @@
+en:
+  theme_metadata:
+    description: "Add a Buy button, Checkout or Deadline timer to a post."
+    settings:
+      plandalf_host: "Enter admin.plandalf.dev or a shop host under plandalf.dev without a protocol, port or path. Deadline timers need your shop’s own host."
+      default_mode: "Choose live or test for Checkouts. Test requires a registered test domain and a Stripe test account."
+      publishers: "Whose posts can show a Buy button, Checkout or Deadline timer. Staff means admins and moderators. Everyone else’s stay as a plain link or text."
+      show_in_edited_posts: "Keep showing them after a post is edited. Discourse doesn’t say who made an edit, so turn this off if people who aren’t staff can edit staff posts, such as trust level 4 members or category moderators."
+      banner_timer: "Deadline timer slug above topic lists. Leave blank to hide. Requires your shop’s own host."
+  insert_plandalf: "Insert a Plandalf element"
